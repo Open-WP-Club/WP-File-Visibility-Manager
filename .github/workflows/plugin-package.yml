@@ -11,6 +11,10 @@ on:
       tag:
         description: Release tag to package
         required: true
+      repackage:
+        description: Publish the release's existing zip instead of building it again
+        type: boolean
+        default: false
 
 permissions:
   contents: write
@@ -22,3 +26,4 @@ jobs:
     uses: Open-WP-Club/.github/.github/workflows/plugin-release.yml@main
     with:
       tag: ${{ inputs.tag || github.event.release.tag_name }}
+      repackage: ${{ inputs.repackage == true }}

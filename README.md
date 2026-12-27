@@ -55,6 +55,15 @@ File Visibility Manager is a WordPress plugin that provides granular control ove
 - Must be a valid URL
 - Can be internal or external
 
+## How files are protected
+
+Uploaded files are served by the web server without loading WordPress, so the plugin has to make the server send requests for protected files to WordPress first:
+
+- **Apache:** the plugin writes rules to `wp-content/uploads/.htaccess` (between `# BEGIN File Visibility Manager` and `# END File Visibility Manager`) when it is activated and whenever the settings are saved, and removes them when it is deactivated. The file must be writable.
+- **nginx:** the settings page shows the `location` rule to add to the site's configuration. Until it is added, files are not protected.
+
+WordPress then sends the file to logged-in users (and to anyone for excluded files) and redirects everyone else.
+
 ## Security Features
 
 - Prevents direct file access

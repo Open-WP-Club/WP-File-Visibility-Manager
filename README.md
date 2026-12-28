@@ -74,8 +74,8 @@ WordPress then sends the file to logged-in users (and to anyone for excluded fil
 
 ## Requirements
 
-- WordPress 5.0 or higher
-- PHP 7.2 or higher
+- WordPress 6.8 or higher
+- PHP 8.2 or higher
 
 ## Frequently Asked Questions
 

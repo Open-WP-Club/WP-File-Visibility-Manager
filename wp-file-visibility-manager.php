@@ -3,7 +3,7 @@
  * Plugin Name: File Visibility Manager
  * Tested up to: 7.1.4
  * Description: Manage visibility of files through WordPress admin panel
- * Version: 1.1.0
+ * Version: 1.2.0
  * Author: OpenWPClub.com
  * License: GPL-2.0-or-later
  * Plugin URI: https://github.com/Open-WP-Club/WP-File-Visibility-Manager

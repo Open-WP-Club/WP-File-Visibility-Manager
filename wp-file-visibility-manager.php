@@ -55,6 +55,30 @@ class FileVisibilityManager {
             'file-visibility-manager'
         );
 
+        register_setting(
+            'fvm_settings_group',
+            'fvm_keep_data',
+            array(
+                'type'              => 'string',
+                'default'           => 'no',
+                'sanitize_callback' => static fn( $value ) => 'yes' === $value ? 'yes' : 'no',
+            )
+        );
+        add_settings_field(
+            'fvm_keep_data',
+            __( 'Uninstall', 'wp-file-visibility-manager' ),
+            static function () {
+                printf(
+                    '<label><input type="checkbox" name="fvm_keep_data" value="yes" %1$s /> %2$s</label><p class="description">%3$s</p>',
+                    checked( 'yes', get_option( 'fvm_keep_data' ), false ),
+                    esc_html__( 'Keep data when the plugin is deleted', 'wp-file-visibility-manager' ),
+                    esc_html__( 'When unticked, deleting the plugin from the Plugins screen also removes its settings and data.', 'wp-file-visibility-manager' )
+                );
+            },
+            'file-visibility-manager',
+            'fvm_general_section'
+        );
+
         add_settings_field(
             'protected_extensions',
             'Protected File Extensions',
@@ -331,5 +355,10 @@ register_deactivation_hook(__FILE__, function() {
 // Uninstall: remove the settings.
 register_uninstall_hook(__FILE__, 'fvm_uninstall');
 function fvm_uninstall() {
+    // Keep everything when the site owner chose to keep the data.
+    if ('yes' === get_option('fvm_keep_data')) {
+        return;
+    }
     delete_option('fvm_settings');
+    delete_option('fvm_keep_data');
 }

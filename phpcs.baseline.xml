@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<phpcs-baseline version="3.13.6">
+<violation file="wp-file-visibility-manager.php" sniff="Generic.CodeAnalysis.UnusedFunctionParameter.FoundAfterLastUsed" signature="e398c7ea6cb9647d40d5aa18eb2b9b9422e4706d"/>
+<violation file="wp-file-visibility-manager.php" sniff="Universal.Files.SeparateFunctionsFromOO.Mixed" signature="4e054d6d63e8b48bef7e83a97296b26c515d1fbd"/>
+<violation file="wp-file-visibility-manager.php" sniff="Universal.NamingConventions.NoReservedKeywordParameterNames.newFound" signature="e398c7ea6cb9647d40d5aa18eb2b9b9422e4706d"/>
+<violation file="wp-file-visibility-manager.php" sniff="WordPress.Files.FileName.InvalidClassFileName" signature="3d54fbc170cb22072be380291f59cb1031f54870"/>
+<violation file="wp-file-visibility-manager.php" sniff="WordPress.NamingConventions.PrefixAllGlobals.NonPrefixedClassFound" signature="f1eadd57f79051b954a3095c370d69464fbe08ef"/>
+<violation file="wp-file-visibility-manager.php" sniff="WordPress.NamingConventions.PrefixAllGlobals.NonPrefixedFunctionFound" signature="4e054d6d63e8b48bef7e83a97296b26c515d1fbd"/>
+<violation file="wp-file-visibility-manager.php" sniff="WordPress.NamingConventions.PrefixAllGlobals.NonPrefixedVariableFound" signature="7a6979ea9e8abd97425503e10a4917ab4a26b7e0"/>
+<violation file="wp-file-visibility-manager.php" sniff="WordPress.PHP.YodaConditions.NotYoda" signature="5062c635c2b08a1ad1ebfadb333a047bdefbe2a4"/>
+<violation file="wp-file-visibility-manager.php" sniff="WordPress.PHP.YodaConditions.NotYoda" signature="83d56664b82a36381171e873ba32b1b8f2e584b1"/>
+<violation file="wp-file-visibility-manager.php" sniff="WordPress.PHP.YodaConditions.NotYoda" signature="f2e06a88655b65d6e4f078bf622e3c59840c8cfa"/>
+</phpcs-baseline>
+

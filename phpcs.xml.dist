@@ -1,0 +1,24 @@
+<?xml version="1.0"?>
+<ruleset name="wp-file-visibility-manager">
+	<description>Coding standard for wp-file-visibility-manager: the shared Open WP Club rules.</description>
+
+	<file>wp-file-visibility-manager.php</file>
+
+	<rule ref="OpenWPClub"/>
+
+	<rule ref="WordPress.WP.I18n">
+		<properties>
+			<property name="text_domain" type="array">
+				<element value="wp-file-visibility-manager"/>
+			</property>
+		</properties>
+	</rule>
+
+	<rule ref="WordPress.NamingConventions.PrefixAllGlobals">
+		<properties>
+			<property name="prefixes" type="array">
+				<element value="wp_file_visibility_manager"/>
+			</property>
+		</properties>
+	</rule>
+</ruleset>

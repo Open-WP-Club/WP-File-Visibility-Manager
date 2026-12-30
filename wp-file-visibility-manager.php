@@ -17,6 +17,8 @@
 // Prevent direct file access
 defined( 'ABSPATH' ) || exit;
 
+define( 'WP_FILE_VISIBILITY_MANAGER_VERSION', '1.2.0' );
+
 class FileVisibilityManager {
 	/** Marker of the rules this plugin writes to the uploads .htaccess. */
 	const HTACCESS_MARKER = 'File Visibility Manager';
